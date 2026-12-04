@@ -1,0 +1,124 @@
+# ==========================================
+# Unity - Generated folders
+# ==========================================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# ==========================================
+# Unity - Generated files
+# ==========================================
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.sln.iml
+
+# ==========================================
+# IDE - Rider / Visual Studio
+# ==========================================
+
+.idea/
+.vs/
+*.DotSettings.user
+
+# ==========================================
+# Build artifacts
+# ==========================================
+
+ExportedObj/
+.consulo/
+.gradle/
+*.apk
+*.aab
+*.app
+*.ipa
+*.unitypackage
+*.stackdump
+*.dmp
+
+# ==========================================
+# Operating system
+# ==========================================
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+secrets.json
+credentials.json
+
+# ==========================================
+# Local configuration
+# ==========================================
+
+# Rider
+.idea/
+
+# Local editor configuration
+.vscode/
+
+# ==========================================
+# AI agents - Local data
+# ==========================================
+
+# OpenCode local data
+.opencode/sessions/
+.opencode/logs/
+.opencode/cache/
+
+# Pi / Gentle-Pi local data
+.pi/sessions/
+.pi/logs/
+.pi/cache/
+
+# Local agent logs and temporary output
+*.agent.log
+*.agent.tmp
+agent-output/
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.bak
+*.orig
+*.old
+*.swp
+*.swo
