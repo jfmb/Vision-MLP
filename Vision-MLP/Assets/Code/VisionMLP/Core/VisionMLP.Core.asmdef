@@ -1,0 +1,15 @@
+{
+    "name": "VisionMLP.Core",
+    "rootNamespace": "VisionMLP.Core",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "useGuidsInReferences": false,
+    "noEngineReferences": true,
+    "versionDefines": []
+}
